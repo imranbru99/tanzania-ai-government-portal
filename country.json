@@ -1,0 +1,555 @@
+{
+  "name": "Tanzania",
+  "slug": "tanzania",
+  "iso2": "TZ",
+  "accent": "#1EB53A",
+  "capital": "Dodoma",
+  "officialName": "United Republic of Tanzania",
+  "tagline": "Dodoma union government and Zanzibar's own executive",
+  "population": "≈67 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Swahili",
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Separates union ministries in Dodoma from Zanzibar's own executive",
+    "Names NHIF, NECTA and NIDA",
+    "Routes by region, district and ward"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "home",
+    "foreign",
+    "justice"
+  ],
+  "nationalFocus": "NHIF cover, NECTA examinations, and NIDA identity under the Dodoma union government.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "Dodoma",
+        "districts": [
+          {
+            "name": "Dodoma City",
+            "areas": [
+              "Dodoma",
+              "Chamwino"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dar es Salaam",
+        "districts": [
+          {
+            "name": "Ilala",
+            "areas": [
+              "Kariakoo",
+              "Upanga"
+            ]
+          },
+          {
+            "name": "Kinondoni",
+            "areas": [
+              "Kinondoni",
+              "Kawe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arusha",
+        "districts": [
+          {
+            "name": "Arusha City",
+            "areas": [
+              "Arusha"
+            ]
+          },
+          {
+            "name": "Meru",
+            "areas": [
+              "Usa River"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mwanza",
+        "districts": [
+          {
+            "name": "Ilemela",
+            "areas": [
+              "Ilemela"
+            ]
+          },
+          {
+            "name": "Nyamagana",
+            "areas": [
+              "Nyamagana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mbeya",
+        "districts": [
+          {
+            "name": "Mbeya City",
+            "areas": [
+              "Mbeya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kilimanjaro",
+        "districts": [
+          {
+            "name": "Moshi",
+            "areas": [
+              "Moshi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zanzibar Urban/West",
+        "districts": [
+          {
+            "name": "Mjini",
+            "areas": [
+              "Stone Town"
+            ]
+          },
+          {
+            "name": "Magharibi",
+            "areas": [
+              "Magharibi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pemba North",
+        "districts": [
+          {
+            "name": "Wete",
+            "areas": [
+              "Wete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "United presidential republic. The president of the Union is head of state and government. Zanzibar has its own president and ministers for non-union matters.",
+  "executive": "Checked 2 December 2026: Samia Suluhu Hassan is president of the United Republic of Tanzania. On 13 November 2025 she appointed Mwigulu Nchemba prime minister, succeeding Kassim Majaliwa.",
+  "repoDescription": "Citizen desk for Tanzania following the Union government in Dodoma under President Samia Suluhu Hassan and Prime Minister Mwigulu Nchemba. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.tanzania.go.tz/",
+    "https://www.moh.go.tz/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The union health ministry sets policy for the mainland and works with the National Health Insurance Fund. Zanzibar runs its own health services.",
+      "services": [
+        {
+          "name": "NHIF membership",
+          "description": "NHIF membership is handled by Ministry of Health for a resident of Tanzania."
+        },
+        {
+          "name": "Referral hospital booking",
+          "description": "Referral hospital booking is handled by Ministry of Health for a resident of Tanzania."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "NHIF membership does not show the applicant in Tanzania",
+        "Referral hospital booking was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start NHIF membership only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Referral hospital booking; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NHIF membership",
+          "steps": [
+            {
+              "title": "Confirm NHIF membership",
+              "body": "Check that Ministry of Health is the body that accepts NHIF membership for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NHIF membership. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NHIF membership and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Science and Technology",
+      "icon": "GraduationCap",
+      "description": "Education covers NECTA examinations, schools and higher-education coordination on the mainland.",
+      "services": [
+        {
+          "name": "NECTA result",
+          "description": "NECTA result is handled by Ministry of Education, Science and Technology for a resident of Tanzania."
+        },
+        {
+          "name": "School leaving certificate",
+          "description": "School leaving certificate is handled by Ministry of Education, Science and Technology for a resident of Tanzania."
+        },
+        {
+          "name": "Higher-education loan pointer",
+          "description": "Higher-education loan pointer is handled by Ministry of Education, Science and Technology for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "NECTA result does not show the applicant in Tanzania",
+        "School leaving certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Science and Technology record"
+      ],
+      "documentTips": [
+        "Start NECTA result only after the identity document matches the spelling held by Ministry of Education, Science and Technology.",
+        "Keep the receipt for School leaving certificate; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NECTA result",
+          "steps": [
+            {
+              "title": "Confirm NECTA result",
+              "body": "Check that Ministry of Education, Science and Technology is the body that accepts NECTA result for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NECTA result. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NECTA result and save the reference number. Use it if you later ask about Higher-education loan pointer."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the union budget, the Tanzania Revenue Authority and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "TRA TIN certificate",
+          "description": "TRA TIN certificate is handled by Ministry of Finance for a resident of Tanzania."
+        },
+        {
+          "name": "Income-tax filing",
+          "description": "Income-tax filing is handled by Ministry of Finance for a resident of Tanzania."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "TRA TIN certificate does not show the applicant in Tanzania",
+        "Income-tax filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start TRA TIN certificate only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Income-tax filing; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File TRA TIN certificate",
+          "steps": [
+            {
+              "title": "Confirm TRA TIN certificate",
+              "body": "Check that Ministry of Finance is the body that accepts TRA TIN certificate for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for TRA TIN certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit TRA TIN certificate and save the reference number. Use it if you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "Home affairs covers immigration, the police and NIDA identity registration. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "NIDA number",
+          "description": "NIDA number is handled by Ministry of Home Affairs for a resident of Tanzania."
+        },
+        {
+          "name": "Passport application at immigration",
+          "description": "Passport application at immigration is handled by Ministry of Home Affairs for a resident of Tanzania."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Home Affairs for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "NIDA number does not show the applicant in Tanzania",
+        "Passport application at immigration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Home Affairs record"
+      ],
+      "documentTips": [
+        "Start NIDA number only after the identity document matches the spelling held by Ministry of Home Affairs.",
+        "Keep the receipt for Passport application at immigration; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIDA number",
+          "steps": [
+            {
+              "title": "Confirm NIDA number",
+              "body": "Check that Ministry of Home Affairs is the body that accepts NIDA number for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NIDA number. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NIDA number and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs and East African Cooperation",
+      "icon": "Globe",
+      "description": "Foreign affairs and East African cooperation run missions and regional files. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs and East African Cooperation for a resident of Tanzania."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs and East African Cooperation for a resident of Tanzania."
+        },
+        {
+          "name": "EAC movement query",
+          "description": "EAC movement query is handled by Ministry of Foreign Affairs and East African Cooperation for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Tanzania",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs and East African Cooperation record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs and East African Cooperation.",
+        "Keep the receipt for Document legalisation; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs and East African Cooperation is the body that accepts Consular assistance for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about EAC movement query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Constitutional and Legal Affairs",
+      "icon": "Scale",
+      "description": "Constitutional and legal affairs cover the attorney general's legislative work and legal aid pointers.",
+      "services": [
+        {
+          "name": "Attorney general enquiry",
+          "description": "Attorney general enquiry is handled by Ministry of Constitutional and Legal Affairs for a resident of Tanzania."
+        },
+        {
+          "name": "Legal aid pointer",
+          "description": "Legal aid pointer is handled by Ministry of Constitutional and Legal Affairs for a resident of Tanzania."
+        },
+        {
+          "name": "Gazette notice",
+          "description": "Gazette notice is handled by Ministry of Constitutional and Legal Affairs for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "Attorney general enquiry does not show the applicant in Tanzania",
+        "Legal aid pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Constitutional and Legal Affairs record"
+      ],
+      "documentTips": [
+        "Start Attorney general enquiry only after the identity document matches the spelling held by Ministry of Constitutional and Legal Affairs.",
+        "Keep the receipt for Legal aid pointer; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attorney general enquiry",
+          "steps": [
+            {
+              "title": "Confirm Attorney general enquiry",
+              "body": "Check that Ministry of Constitutional and Legal Affairs is the body that accepts Attorney general enquiry for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Attorney general enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Attorney general enquiry and save the reference number. Use it if you later ask about Gazette notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "Agriculture covers crop programmes, the warehouse receipt system and extension on the mainland.",
+      "services": [
+        {
+          "name": "Warehouse receipt",
+          "description": "Warehouse receipt is handled by Ministry of Agriculture for a resident of Tanzania."
+        },
+        {
+          "name": "Fertiliser notice",
+          "description": "Fertiliser notice is handled by Ministry of Agriculture for a resident of Tanzania."
+        },
+        {
+          "name": "Extension visit",
+          "description": "Extension visit is handled by Ministry of Agriculture for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "Warehouse receipt does not show the applicant in Tanzania",
+        "Fertiliser notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture record"
+      ],
+      "documentTips": [
+        "Start Warehouse receipt only after the identity document matches the spelling held by Ministry of Agriculture.",
+        "Keep the receipt for Fertiliser notice; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Warehouse receipt",
+          "steps": [
+            {
+              "title": "Confirm Warehouse receipt",
+              "body": "Check that Ministry of Agriculture is the body that accepts Warehouse receipt for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Warehouse receipt. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Warehouse receipt and save the reference number. Use it if you later ask about Extension visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minerals",
+      "name": "Ministry of Minerals",
+      "icon": "Mountain",
+      "description": "Minerals covers mining licences and the gemstone and gold sector. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Mining licence",
+          "description": "Mining licence is handled by Ministry of Minerals for a resident of Tanzania."
+        },
+        {
+          "name": "Dealer permit",
+          "description": "Dealer permit is handled by Ministry of Minerals for a resident of Tanzania."
+        },
+        {
+          "name": "Royalty query",
+          "description": "Royalty query is handled by Ministry of Minerals for a resident of Tanzania."
+        }
+      ],
+      "commonIssues": [
+        "Mining licence does not show the applicant in Tanzania",
+        "Dealer permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Minerals record"
+      ],
+      "documentTips": [
+        "Start Mining licence only after the identity document matches the spelling held by Ministry of Minerals.",
+        "Keep the receipt for Dealer permit; local counters in Tanzania ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mining licence",
+          "steps": [
+            {
+              "title": "Confirm Mining licence",
+              "body": "Check that Ministry of Minerals is the body that accepts Mining licence for a resident of Tanzania, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Mining licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Mining licence and save the reference number. Use it if you later ask about Royalty query."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
